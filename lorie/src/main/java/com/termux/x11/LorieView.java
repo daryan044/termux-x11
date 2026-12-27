@@ -616,7 +616,7 @@ public class LorieView extends SurfaceView implements InputStub {
 
     // It is used in native code
     void setClipboardText(String text) {
-        clipboard.setPrimaryClip(ClipData.newPlainText("X11 clipboard", text));
+        clipboard.setPrimaryClip(ClipData.newPlainText(getContext().getString(R.string.lorie_ui_clipboard_label), text));
 
         // Android does not send PrimaryClipChanged event to the window which posted event
         // But in the case we are owning focus and clipboard is unchanged it will be replaced by the same value on X server side.
