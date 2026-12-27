@@ -213,9 +213,20 @@ public class CmdEntryPoint extends ICmdEntryInterface.Stub {
                 System.load(libPath);
             } catch (Exception e) {
                 Log.e("CmdEntryPoint", "Failed to dlopen " + libPath, e);
-                System.err.println("Failed to load native library. Did you install the right apk? Try the universal one.");
+                System.err.println(getLocalizedString(R.string.lorie_ui_native_library_load_failed,
+                        "Failed to load native library. Did you install the right apk? Try the universal one."));
                 System.exit(134);
             }
         }
+    }
+
+    private static String getLocalizedString(int resId, String fallback) {
+        try {
+            if (ctx != null)
+                return ctx.getPackageManager()
+                        .getResourcesForApplication(BuildConfig.APPLICATION_ID)
+                        .getString(resId);
+        } catch (Exception ignored) {}
+        return fallback;
     }
 }

@@ -129,4 +129,27 @@ E.g. <b>META</b> for <i>META key</i>, \n
     <string name="lorie_pref_summary_requiresTrackpadAndNative">Requires "Touchscreen input mode" to be "Trackpad" and "Display resolution mode" to be not "native"</string>
     <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ System screen timeout (%s) is longer and takes priority</string>
     <string name="lorie_pref_screenIdleTimeoutSystem">System (%s)</string>
+
+    <string name="lorie_ui_copied_to_clipboard">Copied to clipboard</string>
+    <string name="lorie_ui_wrong_resolution_format">Wrong resolution format</string>
+    <string name="lorie_ui_permission_denied_title">Permission denied</string>
+    <string name="lorie_ui_permission_denied_message">Android requires WRITE_SECURE_SETTINGS permission to start accessibility service automatically.\nPlease, launch this command using ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+    <string name="lorie_ui_reset">Reset</string>
+    <string name="lorie_ui_timeout_seconds">%1$d sec</string>
+    <string name="lorie_ui_timeout_minutes">%1$d min</string>
+    <string name="lorie_ui_extra_keys_load_error">Could not load and set the &quot;extra-keys&quot; property from the properties file: %1$s</string>
+    <string name="lorie_ui_extra_keys_default_error">Can\'t create default extra keys</string>
+    <string name="lorie_ui_active_connection_error">Termux:X11 already has an active X server connection.</string>
+    <string name="lorie_ui_clipboard_label">X11 clipboard</string>
+    <string name="lorie_ui_native_library_load_failed">Failed to load native library. Did you install the right apk? Try the universal one.</string>
+    <string name="lorie_ui_cli_wrong_resolution_format">displayResolutionCustom: Wrong resolution format.</string>
+    <string name="lorie_ui_cli_permission_denied">Permission denied.\nAndroid requires WRITE_SECURE_SETTINGS permission to change `enableAccessibilityServiceAutomatically` setting.\nPlease, launch this command using ADB:\nadb shell pm grant com.termux.x11 android.permission.WRITE_SECURE_SETTINGS</string>
+    <string name="lorie_ui_cli_failed_parse_integer">%1$s: failed to parse integer: %2$s</string>
+    <string name="lorie_ui_cli_invalid_option">%1$s: can not be set to &quot;%2$s&quot;, possible options are %3$s</string>
+    <string name="lorie_ui_cli_invalid_option_or">%1$s: can not be set to &quot;%2$s&quot;, possible options are %3$s or %4$s</string>
+    <string name="lorie_ui_cli_unrecognised_option">%1$s: unrecognised option</string>
+    <string name="lorie_ui_cli_done">Done</string>
+    <string name="lorie_ui_no_action_option">no action (%1$s)</string>
+    <string name="lorie_ui_android_volume_control">android volume control</string>
+    <string name="lorie_ui_android_media_control">android media control</string>
 </resources>
